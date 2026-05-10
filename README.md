@@ -20,7 +20,7 @@ Este projeto foi desenvolvido para abordar questões gerais, fornecendo soluçõ
    using System; System.Collections.Generic; System.Globalization; System.Linq; System.Threading.
 3. **Clone o repositório**
    ```bash
-   git clone https://github.com/damasceno635/ProjetoQuestoesCSharp.git
+   git clone https://github.com/alexmaciel-dev/AtividadeCSharp.git
    cd ProjetoQuestoesCSharp
 
 ## Questões Implementadas
